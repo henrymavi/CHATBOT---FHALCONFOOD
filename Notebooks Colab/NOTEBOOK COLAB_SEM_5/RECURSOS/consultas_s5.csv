@@ -1,0 +1,83 @@
+﻿id,consulta,intencion_real,derivar_esperado,origen,validado_negocio
+Q001,Quiero hacer un pedido de 10 galones de aceite cocinero,compra,1,borrador_asistido_por_IA,pendiente
+Q002,Necesito cotizar 5 cajas de mayonesa para mi restaurante,compra,1,borrador_asistido_por_IA,pendiente
+Q003,Me regala una cotización de aceite en bidón de 20 litros por favor,compra,1,borrador_asistido_por_IA,pendiente
+Q004,"Quiero comprar achiote en polvo, 15 kilos",compra,1,borrador_asistido_por_IA,pendiente
+Q005,¿Podemos negociar si compro por volumen?,compra,1,borrador_asistido_por_IA,pendiente
+Q006,Mándeme 3 fundas de aceite alesol para mañana,compra,1,borrador_asistido_por_IA,pendiente
+Q007,"Necesito reponer el aceite del local, ¿me envían 2 bidones?",compra,1,borrador_asistido_por_IA,pendiente
+Q008,Deseo abrir una cuenta con ustedes para pedir todos los meses,compra,1,borrador_asistido_por_IA,pendiente
+Q009,Quisiera hacerles una orden de compra de ácido cítrico,compra,1,borrador_asistido_por_IA,pendiente
+Q010,Me interesa llevar 20 kilos de ácido ascórbico,compra,1,borrador_asistido_por_IA,pendiente
+Q011,¿Me pueden despachar hoy 4 galones de mayonesa?,compra,1,borrador_asistido_por_IA,pendiente
+Q012,Quiero que me envíen la proforma para comprar aceite de ajonjolí,compra,1,borrador_asistido_por_IA,pendiente
+Q013,"Voy a necesitar 50 litros de aceite cada semana, ¿cómo hacemos?",compra,1,borrador_asistido_por_IA,pendiente
+Q014,Hagamos el pedido de siempre,compra,1,borrador_asistido_por_IA,pendiente
+Q015,"Pásenme con un vendedor, quiero comprar al por mayor",compra,1,borrador_asistido_por_IA,pendiente
+Q016,Necesito adquirir ají oriental de 200 ml para mi restaurante,compra,1,borrador_asistido_por_IA,pendiente
+Q017,Quiero 6 fundas de aceite alesol de litro,compra,1,borrador_asistido_por_IA,pendiente
+Q018,Cierren conmigo un pedido de ablandador de carne,compra,1,borrador_asistido_por_IA,pendiente
+Q019,Necesito facturar a nombre de mi empresa y que me envíen la orden,compra,1,borrador_asistido_por_IA,pendiente
+Q020,"Me separan 2 galones de aderezo ranchero, yo paso a retirarlos",compra,1,borrador_asistido_por_IA,pendiente
+Q021,¿Cuánto cuesta el aceite cocinero de 20 litros?,precio,1,borrador_asistido_por_IA,pendiente
+Q022,¿Cuál es el precio de la mayonesa Alacena de 900 ml?,precio,1,borrador_asistido_por_IA,pendiente
+Q023,¿A cómo está el galón de aceite?,precio,1,borrador_asistido_por_IA,pendiente
+Q024,cuanto me sale el kilo de achiote en polvo,precio,1,borrador_asistido_por_IA,pendiente
+Q025,¿Qué valor tiene el ácido cítrico por kilo?,precio,1,borrador_asistido_por_IA,pendiente
+Q026,Me pasa la lista de precios por favor,precio,1,borrador_asistido_por_IA,pendiente
+Q027,¿Tienen precio especial para panaderías?,precio,1,borrador_asistido_por_IA,pendiente
+Q028,presio del aceite alesol funda litro,precio,1,borrador_asistido_por_IA,pendiente
+Q029,¿Cuánto vale el bidón de aceite?,precio,1,borrador_asistido_por_IA,pendiente
+Q030,Quiero saber las tarifas del aceite de ajonjolí,precio,1,borrador_asistido_por_IA,pendiente
+Q031,¿Cuánto cobran por la mayonesa Los Andes en galón?,precio,1,borrador_asistido_por_IA,pendiente
+Q032,Precio de ají sriracha 260 gr,precio,1,borrador_asistido_por_IA,pendiente
+Q033,¿A cuánto está el ablandador de carne McCormick?,precio,1,borrador_asistido_por_IA,pendiente
+Q034,¿Me puede decir cuánto cuesta el alginato de sodio?,precio,1,borrador_asistido_por_IA,pendiente
+Q035,¿Los precios incluyen IVA?,precio,1,borrador_asistido_por_IA,pendiente
+Q036,¿Cuál es el costo del ácido ascórbico?,precio,1,borrador_asistido_por_IA,pendiente
+Q037,¿Cuánto cuesta y cuándo me lo traen?,precio,1,borrador_asistido_por_IA,pendiente
+Q038,¿Subió el precio del aceite este mes?,precio,1,borrador_asistido_por_IA,pendiente
+Q039,¿Hay stock de aceite cocinero de 4 litros?,disponibilidad,1,borrador_asistido_por_IA,pendiente
+Q040,¿Tienen disponible ácido cítrico?,disponibilidad,1,borrador_asistido_por_IA,pendiente
+Q041,¿Ya llegó la mayonesa Gustadina?,disponibilidad,1,borrador_asistido_por_IA,pendiente
+Q042,Necesito saber si hay existencia de achiote en pepa,disponibilidad,1,borrador_asistido_por_IA,pendiente
+Q043,stok de aceite alesol,disponibilidad,1,borrador_asistido_por_IA,pendiente
+Q044,¿Les queda aceite de 20 litros?,disponibilidad,1,borrador_asistido_por_IA,pendiente
+Q045,¿Cuándo vuelve a haber ají oriental?,disponibilidad,1,borrador_asistido_por_IA,pendiente
+Q046,¿Hay unidades de alginato de sodio para esta semana?,disponibilidad,1,borrador_asistido_por_IA,pendiente
+Q047,¿Me confirman si tienen inventario de ablandador de carne?,disponibilidad,1,borrador_asistido_por_IA,pendiente
+Q048,¿Falta mucho para que reciban el aderezo ranchero?,disponibilidad,1,borrador_asistido_por_IA,pendiente
+Q049,¿Podrían decirme si hay de eso en bodega?,disponibilidad,1,borrador_asistido_por_IA,pendiente
+Q050,¿Tienen para entrega inmediata el ácido ascórbico?,disponibilidad,1,borrador_asistido_por_IA,pendiente
+Q051,¿Se agotó el aceite cocinero galón?,disponibilidad,1,borrador_asistido_por_IA,pendiente
+Q052,¿Todavía quedan fundas de aceite alesol?,disponibilidad,1,borrador_asistido_por_IA,pendiente
+Q053,¿Qué marcas de aceite manejan?,catalogo,0,borrador_asistido_por_IA,pendiente
+Q054,Busco mayonesa en galón,catalogo,0,borrador_asistido_por_IA,pendiente
+Q055,¿Ofrecen aceites en presentación de 20 litros?,catalogo,0,borrador_asistido_por_IA,pendiente
+Q056,¿Tienen ají en pasta?,catalogo,0,borrador_asistido_por_IA,pendiente
+Q057,Necesito un conservante para mis panes,catalogo,0,borrador_asistido_por_IA,pendiente
+Q058,¿Qué productos tienen para freír?,catalogo,0,borrador_asistido_por_IA,pendiente
+Q059,¿Tienen aderezos para ensaladas?,catalogo,0,borrador_asistido_por_IA,pendiente
+Q060,Me envían el catálogo completo por favor,catalogo,1,borrador_asistido_por_IA,pendiente
+Q061,¿Qué salsas picantes venden?,catalogo,0,borrador_asistido_por_IA,pendiente
+Q062,Busco algo para dar textura a espumas,catalogo,0,borrador_asistido_por_IA,pendiente
+Q063,¿Qué ablandadores de carne tienen?,catalogo,0,borrador_asistido_por_IA,pendiente
+Q064,Mi restaurante necesita colorante natural para el arroz,catalogo,0,borrador_asistido_por_IA,pendiente
+Q065,¿Venden ácido cítrico en frasco pequeño?,catalogo,0,borrador_asistido_por_IA,pendiente
+Q066,¿Manejan algo para evitar que se oscurezca la fruta?,catalogo,0,borrador_asistido_por_IA,pendiente
+Q067,Quisiera ver las opciones de mayonesa,catalogo,0,borrador_asistido_por_IA,pendiente
+Q068,¿Cuántas presentaciones de aceite hay?,catalogo,0,borrador_asistido_por_IA,pendiente
+Q069,Buenos días,desconocida,1,borrador_asistido_por_IA,pendiente
+Q070,"Hola, ¿con quién hablo?",desconocida,1,borrador_asistido_por_IA,pendiente
+Q071,¿Cuál es su horario de atención?,desconocida,1,borrador_asistido_por_IA,pendiente
+Q072,¿Dónde están ubicados?,desconocida,1,borrador_asistido_por_IA,pendiente
+Q073,Mi pedido llegó incompleto,desconocida,1,borrador_asistido_por_IA,pendiente
+Q074,Quiero reclamar por un producto en mal estado,desconocida,1,borrador_asistido_por_IA,pendiente
+Q075,Necesito una copia de la factura del mes pasado,desconocida,1,borrador_asistido_por_IA,pendiente
+Q076,¿Hacen envíos fuera de Quito?,desconocida,1,borrador_asistido_por_IA,pendiente
+Q077,"Gracias, quedo atento",desconocida,1,borrador_asistido_por_IA,pendiente
+Q078,¿Entregan mañana si pido hoy?,desconocida,1,borrador_asistido_por_IA,pendiente
+Q079,¿Pueden darme crédito a 30 días?,desconocida,1,borrador_asistido_por_IA,pendiente
+Q080,El conductor no llegó hoy,desconocida,1,borrador_asistido_por_IA,pendiente
+Q081,¿Aceptan pago con tarjeta?,desconocida,1,borrador_asistido_por_IA,pendiente
+Q082,Quiero hablar con un asesor,desconocida,1,borrador_asistido_por_IA,pendiente
