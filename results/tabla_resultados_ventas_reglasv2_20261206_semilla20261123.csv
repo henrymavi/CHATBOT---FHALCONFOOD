@@ -1,6 +1,0 @@
-﻿modelo,particion,umbral,casos_prueba,positivos,TP,FN,FP,TN,exactitud,precision,recall,F1
-No derivar nunca,"estratificada por intención 70/30, semilla 20261123",—,25,15,0,15,0,10,0.4,0.0,0.0,0.0
-Derivar siempre,"estratificada por intención 70/30, semilla 20261123",—,25,15,15,0,10,0,0.6,0.6,1.0,0.75
-Reglas v2,"estratificada por intención 70/30, semilla 20261123",—,25,15,15,0,6,4,0.76,0.714,1.0,0.833
-"TF-IDF + reg. logística (umbral 0,50)","estratificada por intención 70/30, semilla 20261123",0.5,25,15,14,1,9,1,0.6,0.609,0.933,0.737
-TF-IDF + reg. logística (umbral 0.60),"estratificada por intención 70/30, semilla 20261123",0.6,25,15,14,1,9,1,0.6,0.609,0.933,0.737
