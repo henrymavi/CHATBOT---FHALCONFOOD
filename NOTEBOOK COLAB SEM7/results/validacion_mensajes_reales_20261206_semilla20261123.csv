@@ -1,5 +1,0 @@
-﻿modelo,casos,TP,FN,FP,TN,exactitud,precision,recall,F1,acierto_intencion
-Derivar siempre,19,13,0,6,0,0.684,0.684,1.0,0.813,
-Reglas v1,19,11,2,6,0,0.579,0.647,0.846,0.733,0.316
-Reglas v2,19,12,1,5,1,0.684,0.706,0.923,0.8,0.368
-Modelo umbral 0.60,19,13,0,6,0,0.684,0.684,1.0,0.813,0.263

@@ -1,8 +1,0 @@
-﻿grupo,baja_acierto_media,baja_acierto_desv,cambio_p_catalogo,textos_afectados
-"Palabras de precio (cuánto, precio, cuesta, vale, valor, costo)",10.0,4.401,0.009,0.228
-"Marco de la pregunta (tienen, manejan, qué, para, que, algo)",4.0,3.893,0.051,0.294
-"Palabras de compra (necesito, quiero, pedido, orden, comprar)",3.8,5.872,0.012,0.246
-"Palabras de disponibilidad (hay, disponible, existencia, stock)",1.6,2.01,0.001,0.078
-Signos de pregunta (¿ ?),1.2,3.694,0.011,0.568
-"Saludo y cortesía (hola, buenas, favor, gracias)",-0.6,2.683,0.002,0.096
-Cantidades y números,-1.4,2.349,0.003,0.228

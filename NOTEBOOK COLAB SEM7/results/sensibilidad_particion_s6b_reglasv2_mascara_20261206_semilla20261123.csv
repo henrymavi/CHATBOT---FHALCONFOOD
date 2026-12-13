@@ -1,7 +1,0 @@
-﻿,exactitud,exactitud,precision,precision,recall,recall,F1,F1,FN,FN,FP,FP
-,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std
-modelo,,,,,,,,,,,,
-Derivar siempre,0.818,0.02,0.818,0.02,1.0,0.0,0.9,0.012,0.0,0.0,4.55,0.51
-"Modelo umbral 0,50",0.888,0.053,0.898,0.041,0.975,0.05,0.934,0.033,0.5,1.0,2.3,1.031
-Modelo umbral 0.30,0.892,0.045,0.937,0.044,0.933,0.057,0.933,0.029,1.35,1.137,1.35,0.988
-Reglas v2,1.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0
