@@ -1,0 +1,39 @@
+﻿id,consulta,intencion_real,derivar_esperado,tipo_caso,origen,n_items,pred_modelo,deriva_modelo,pred_reglas_v1,deriva_reglas_v1,pred_reglas_v2,deriva_reglas_v2
+R001,¿Por cuánto me deja el galón de aceite cocinero?,precio,1,modismo de precio,redactado_por_IA_conociendo_las_reglas_v2,3,precio,1,desconocida,1,desconocida,1
+R002,¿En cuánto está la mayonesa Gustadina?,precio,1,modismo de precio,redactado_por_IA_conociendo_las_reglas_v2,3,precio,1,desconocida,1,desconocida,1
+R003,Me pasan el costito del ácido cítrico por kilo,precio,1,modismo de precio,redactado_por_IA_conociendo_las_reglas_v2,3,precio,1,desconocida,1,desconocida,1
+R004,¿Cómo está de precio el achiote en polvo?,precio,1,modismo de precio,redactado_por_IA_conociendo_las_reglas_v2,3,precio,1,precio,1,precio,1
+R005,¿Cuánto es por una caja de aceite alesol?,precio,1,modismo de precio,redactado_por_IA_conociendo_las_reglas_v2,3,precio,1,desconocida,1,desconocida,1
+R006,¿Qué tal de valores el aderezo ranchero?,precio,1,modismo de precio,redactado_por_IA_conociendo_las_reglas_v2,3,disponibilidad,1,precio,1,precio,1
+R007,¿Ya tienen de vuelta el ablandador de carne?,disponibilidad,1,modismo de disponibilidad,redactado_por_IA_conociendo_las_reglas_v2,3,disponibilidad,1,catalogo,0,catalogo,0
+R008,¿Les ha entrado mayonesa nueva esta semana?,disponibilidad,1,modismo de disponibilidad,redactado_por_IA_conociendo_las_reglas_v2,3,disponibilidad,1,desconocida,1,desconocida,1
+R009,¿Ya les llegaron las fundas de aceite alesol?,disponibilidad,1,modismo de disponibilidad,redactado_por_IA_conociendo_las_reglas_v2,3,disponibilidad,1,desconocida,1,desconocida,1
+R010,¿Tienen a la mano alginato de sodio?,disponibilidad,1,modismo de disponibilidad,redactado_por_IA_conociendo_las_reglas_v2,3,disponibilidad,1,catalogo,0,catalogo,0
+R011,¿Se terminó el achiote en polvo?,disponibilidad,1,modismo de disponibilidad,redactado_por_IA_conociendo_las_reglas_v2,3,disponibilidad,1,desconocida,1,desconocida,1
+R012,¿Cuándo repone el aceite cocinero?,disponibilidad,1,modismo de disponibilidad,redactado_por_IA_conociendo_las_reglas_v2,3,disponibilidad,1,desconocida,1,desconocida,1
+R013,Envíenme 5 cajas de mayonesa al local,compra,1,sinónimo de compra,redactado_por_IA_conociendo_las_reglas_v2,3,compra,1,desconocida,1,desconocida,1
+R014,Resérvenme 3 galones de aderezo ranchero,compra,1,sinónimo de compra,redactado_por_IA_conociendo_las_reglas_v2,3,compra,1,desconocida,1,desconocida,1
+R015,Quisiera encargar 20 kilos de ácido cítrico,compra,1,sinónimo de compra,redactado_por_IA_conociendo_las_reglas_v2,3,compra,1,desconocida,1,desconocida,1
+R016,Anótenme 10 fundas de aceite alesol para mañana,compra,1,sinónimo de compra,redactado_por_IA_conociendo_las_reglas_v2,3,compra,1,desconocida,1,desconocida,1
+R017,Mándenme dos bidones de aceite cocinero,compra,1,sinónimo de compra,redactado_por_IA_conociendo_las_reglas_v2,3,compra,1,desconocida,1,desconocida,1
+R018,Sumen 8 kilos de achiote a mi orden,compra,1,sinónimo de compra,redactado_por_IA_conociendo_las_reglas_v2,3,compra,1,desconocida,1,desconocida,1
+R019,cuanto cuesa el aseite de ajonjolí,precio,1,error de ortografía,redactado_por_IA_conociendo_las_reglas_v2,3,precio,1,desconocida,1,desconocida,1
+R020,hay stock de ácido sitrico?,disponibilidad,1,error de ortografía,redactado_por_IA_conociendo_las_reglas_v2,2,disponibilidad,1,disponibilidad,1,disponibilidad,1
+R021,quiero comprar 5 fundas de aseite alesol,compra,1,error de ortografía,redactado_por_IA_conociendo_las_reglas_v2,3,compra,1,compra,1,compra,1
+R022,disponibilidad de mayonesa gustadina,disponibilidad,1,error de ortografía,redactado_por_IA_conociendo_las_reglas_v2,3,disponibilidad,1,desconocida,1,desconocida,1
+R023,¿Aceptan pago con tarjeta de crédito?,desconocida,1,fuera de alcance,redactado_por_IA_conociendo_las_reglas_v2,0,desconocida,1,desconocida,1,desconocida,1
+R024,¿Dónde queda su bodega para retirar?,desconocida,1,fuera de alcance,redactado_por_IA_conociendo_las_reglas_v2,0,disponibilidad,1,desconocida,1,disponibilidad,1
+R025,Me cobraron dos veces la última compra,desconocida,1,fuera de alcance,redactado_por_IA_conociendo_las_reglas_v2,0,compra,1,desconocida,1,desconocida,1
+R026,¿Tienen servicio de entrega a domicilio en Cumbayá?,desconocida,1,fuera de alcance,redactado_por_IA_conociendo_las_reglas_v2,0,disponibilidad,1,catalogo,1,catalogo,1
+R027,Necesito cambiar la dirección de mi cuenta,desconocida,1,fuera de alcance,redactado_por_IA_conociendo_las_reglas_v2,0,compra,1,catalogo,1,catalogo,1
+R028,¿Puedo hablar con el gerente?,desconocida,1,fuera de alcance,redactado_por_IA_conociendo_las_reglas_v2,0,desconocida,1,desconocida,1,desconocida,1
+R029,¿Qué tienen para dar sabor picante a las carnes?,catalogo,0,catálogo por uso,redactado_por_IA_conociendo_las_reglas_v2,3,catalogo,0,catalogo,0,catalogo,0
+R030,Busco algo para que no se oxide la fruta cortada,catalogo,0,catálogo por uso,redactado_por_IA_conociendo_las_reglas_v2,2,catalogo,0,catalogo,0,catalogo,0
+R031,¿Con qué puedo espesar una salsa?,catalogo,0,catálogo por uso,redactado_por_IA_conociendo_las_reglas_v2,3,desconocida,1,desconocida,1,desconocida,1
+R032,Quiero ver qué aceites manejan para freír,catalogo,0,catálogo por uso,redactado_por_IA_conociendo_las_reglas_v2,3,catalogo,0,desconocida,1,catalogo,0
+R033,¿Qué aderezos y salsas hay?,catalogo,0,catálogo por uso,redactado_por_IA_conociendo_las_reglas_v2,3,catalogo,0,desconocida,1,desconocida,1
+R034,¿Trabajan con mayonesa Los Andes?,catalogo,0,catálogo con producto,redactado_por_IA_conociendo_las_reglas_v2,3,precio,1,desconocida,1,desconocida,1
+R035,"Mayonesa Alacena de 900 ml, ¿la manejan?",catalogo,0,catálogo con producto,redactado_por_IA_conociendo_las_reglas_v2,3,catalogo,1,desconocida,1,catalogo,0
+R036,¿Qué presentaciones hay del ají oriental?,catalogo,0,catálogo con producto,redactado_por_IA_conociendo_las_reglas_v2,3,catalogo,0,desconocida,1,catalogo,0
+R037,Quiero que me llame un asesor,desconocida,1,derivación explícita,redactado_por_IA_conociendo_las_reglas_v2,0,desconocida,1,desconocida,1,desconocida,1
+R038,Pásame con alguien de ventas,desconocida,1,derivación explícita,redactado_por_IA_conociendo_las_reglas_v2,0,desconocida,1,desconocida,1,desconocida,1
