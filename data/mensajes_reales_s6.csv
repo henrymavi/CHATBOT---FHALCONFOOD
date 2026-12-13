@@ -1,0 +1,20 @@
+﻿id,consulta,intencion_real,derivar_esperado,intencion_validada,comentario,origen,validado_negocio
+W001,Buenos días información de su producto. [nombre] te escribí por facebook,catalogo,1,sí,,mensaje_real_whatsapp,validado_ventas
+W002,Por favor me puede ayudar con información de los palillos.,catalogo,1,sí,,mensaje_real_whatsapp,validado_ventas
+W003,"Buenas tardes, porfavor me puede ayudar con información sobre el azúcar impalpable",catalogo,0,sí,solo necesita información,mensaje_real_whatsapp,validado_ventas
+W004,Buenas tardes le saluda [nombre] quien le llamó para hacer un pedido,precio,1,confirmar,,mensaje_real_whatsapp,validado_ventas
+W005,Buenas noches. Ayúdeme con el precio de la caja de fideo Tallarín de una libra y media libra,precio,0,sí,solo necesita información,mensaje_real_whatsapp,validado_ventas
+W006,Buenas tardes. Por facebook vi la publicidad. Y me dieron este número. Necesito adquirir aceitunas para venta en mi negocio. Soy [nombre] de la ciudad de [ciudad],compra,1,sí,,mensaje_real_whatsapp,validado_ventas
+W007,Buenas tardes. Por favor necesito hacer un pedido. 2 baldes de aceitunas verdes sin hueso. Orégano en qué presentación tienen? Ajo en hojuelas,compra,1,sí,,mensaje_real_whatsapp,validado_ventas
+W008,Buenas tardes en donde están ubicados. Necesito pomas de 100 litros,compra,1,sí,,mensaje_real_whatsapp,validado_ventas
+W009,Porfavor talvez tiene salsa de soya oriental?,disponibilidad,1,confirmar,posible cliente,mensaje_real_whatsapp,validado_ventas
+W010,Quiero saber los precios que ustedes tienen para ver si tomamos una decisión en trabajar con ustedes,precio,1,sí,posible cliente,mensaje_real_whatsapp,validado_ventas
+W011,Buen dia tal vez disponen de canguil para microondas ?,disponibilidad,1,sí,,mensaje_real_whatsapp,validado_ventas
+W012,hola. estoy necesitando afrecho de trigo. me ayuda con la información,catalogo,0,sí,solo necesita información,mensaje_real_whatsapp,validado_ventas
+W013,Buenas tardes por favor ayúdeme con el vamos de ls aceitunas y las alcaparras. 25kg de aceituna rellena. 25 kg de aceituna con pepa para tamales. 3 baldes de alcaparra. El bulto de orégano. Cuanto vale,compra,1,sí,,mensaje_real_whatsapp,validado_ventas
+W014,Buenas me puedes regalar información del saco de palomitas tipo hongo que precio tienen,precio,1,sí,puede ser una venta,mensaje_real_whatsapp,validado_ventas
+W015,"Hola, me ayudas con información del pistacho sin cáscara",catalogo,0,sí,,mensaje_real_whatsapp,validado_ventas
+W016,Buenos días me ayuda con información de las brochetas decorativa,catalogo,0,sí,solo necesita información,mensaje_real_whatsapp,validado_ventas
+W017,Hola buen día más información sobre los hongos por favor,catalogo,0,sí,solo necesita información,mensaje_real_whatsapp,validado_ventas
+W018,Precio de distribuidor de los durazno. por favor gracias,precio,1,sí,posiblemente compra,mensaje_real_whatsapp,validado_ventas
+W019,El paq de sobre manila x cuanto ?,catalogo,1,corregida,requiere la cantidad del sobre no el precio,mensaje_real_whatsapp,validado_ventas

@@ -1,0 +1,4 @@
+﻿variante,prueba25_FN,prueba25_FP,prueba25_F1,FN_medio_20part,FP_medio_20part,F1_medio_20part,reales_FN,reales_FP,reales_acierto_intencion
+Sin normalizar,1,9,0.737,0.1,10.45,0.719,0,6,0.263
+Con normalizador,1,9,0.737,0.1,10.5,0.718,0,6,0.211
+Normalizador + sin saludos,1,9,0.737,0.1,10.55,0.717,0,6,0.316
