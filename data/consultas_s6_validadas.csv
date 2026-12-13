@@ -1,0 +1,83 @@
+﻿id,consulta,intencion_real,derivar_esperado,intencion_validada,comentario,origen,validado_negocio
+Q001,Quiero hacer un pedido de 10 galones de aceite cocinero,compra,1,sí,,borrador_asistido_por_IA,validado_ventas
+Q002,Necesito cotizar 5 cajas de mayonesa para mi restaurante,compra,1,sí,,borrador_asistido_por_IA,validado_ventas
+Q003,Me regala una cotización de aceite en bidón de 20 litros por favor,compra,1,sí,,borrador_asistido_por_IA,validado_ventas
+Q004,"Quiero comprar achiote en polvo, 15 kilos",compra,1,sí,,borrador_asistido_por_IA,validado_ventas
+Q005,¿Podemos negociar si compro por volumen?,compra,1,sí,,borrador_asistido_por_IA,validado_ventas
+Q006,Mándeme 3 fundas de aceite alesol para mañana,compra,1,sí,,borrador_asistido_por_IA,validado_ventas
+Q007,"Necesito reponer el aceite del local, ¿me envían 2 bidones?",compra,1,sí,,borrador_asistido_por_IA,validado_ventas
+Q008,Deseo abrir una cuenta con ustedes para pedir todos los meses,compra,1,sí,,borrador_asistido_por_IA,validado_ventas
+Q009,Quisiera hacerles una orden de compra de ácido cítrico,compra,1,sí,,borrador_asistido_por_IA,validado_ventas
+Q010,Me interesa llevar 20 kilos de ácido ascórbico,compra,1,sí,,borrador_asistido_por_IA,validado_ventas
+Q011,¿Me pueden despachar hoy 4 galones de mayonesa?,compra,1,sí,,borrador_asistido_por_IA,validado_ventas
+Q012,Quiero que me envíen la proforma para comprar aceite de ajonjolí,compra,1,sí,,borrador_asistido_por_IA,validado_ventas
+Q013,"Voy a necesitar 50 litros de aceite cada semana, ¿cómo hacemos?",compra,1,sí,,borrador_asistido_por_IA,validado_ventas
+Q014,Hagamos el pedido de siempre,compra,1,sí,,borrador_asistido_por_IA,validado_ventas
+Q015,"Pásenme con un vendedor, quiero comprar al por mayor",compra,1,sí,,borrador_asistido_por_IA,validado_ventas
+Q016,Necesito adquirir ají oriental de 200 ml para mi restaurante,compra,1,sí,,borrador_asistido_por_IA,validado_ventas
+Q017,Quiero 6 fundas de aceite alesol de litro,compra,1,sí,,borrador_asistido_por_IA,validado_ventas
+Q018,Cierren conmigo un pedido de ablandador de carne,compra,1,sí,,borrador_asistido_por_IA,validado_ventas
+Q019,Necesito facturar a nombre de mi empresa y que me envíen la orden,compra,1,sí,,borrador_asistido_por_IA,validado_ventas
+Q020,"Me separan 2 galones de aderezo ranchero, yo paso a retirarlos",compra,1,sí,,borrador_asistido_por_IA,validado_ventas
+Q021,¿Cuánto cuesta el aceite cocinero de 20 litros?,precio,0,sí,"esto puede responder solo el chat bot, solo necesitaria los precios",borrador_asistido_por_IA,validado_ventas
+Q022,¿Cuál es el precio de la mayonesa Alacena de 900 ml?,precio,0,sí,"esto puede responder solo el chat bot, solo necesitaria los precios",borrador_asistido_por_IA,validado_ventas
+Q023,¿A cómo está el galón de aceite?,precio,0,sí,"esto puede responder solo el chat bot, solo necesitaria los precios",borrador_asistido_por_IA,validado_ventas
+Q024,cuanto me sale el kilo de achiote en polvo,precio,0,sí,"esto puede responder solo el chat bot, solo necesitaria los precios",borrador_asistido_por_IA,validado_ventas
+Q025,¿Qué valor tiene el ácido cítrico por kilo?,precio,0,sí,"esto puede responder solo el chat bot, solo necesitaria los precios",borrador_asistido_por_IA,validado_ventas
+Q026,Me pasa la lista de precios por favor,precio,0,sí,"esto puede responder solo el chat bot, solo necesitaria los precios",borrador_asistido_por_IA,validado_ventas
+Q027,¿Tienen precio especial para panaderías?,precio,0,sí,"esto puede responder solo el chat bot, solo necesitaria los precios",borrador_asistido_por_IA,validado_ventas
+Q028,presio del aceite alesol funda litro,precio,0,sí,"esto puede responder solo el chat bot, solo necesitaria los precios",borrador_asistido_por_IA,validado_ventas
+Q029,¿Cuánto vale el bidón de aceite?,precio,0,sí,"esto puede responder solo el chat bot, solo necesitaria los precios",borrador_asistido_por_IA,validado_ventas
+Q030,Quiero saber las tarifas del aceite de ajonjolí,precio,0,sí,"esto puede responder solo el chat bot, solo necesitaria los precios",borrador_asistido_por_IA,validado_ventas
+Q031,¿Cuánto cobran por la mayonesa Los Andes en galón?,precio,0,sí,"esto puede responder solo el chat bot, solo necesitaria los precios",borrador_asistido_por_IA,validado_ventas
+Q032,Precio de ají sriracha 260 gr,precio,0,sí,"esto puede responder solo el chat bot, solo necesitaria los precios",borrador_asistido_por_IA,validado_ventas
+Q033,¿A cuánto está el ablandador de carne McCormick?,precio,0,sí,"esto puede responder solo el chat bot, solo necesitaria los precios",borrador_asistido_por_IA,validado_ventas
+Q034,¿Me puede decir cuánto cuesta el alginato de sodio?,precio,0,sí,"esto puede responder solo el chat bot, solo necesitaria los precios",borrador_asistido_por_IA,validado_ventas
+Q035,¿Los precios incluyen IVA?,precio,0,sí,"esto puede responder solo el chat bot, solo necesitaria los precios",borrador_asistido_por_IA,validado_ventas
+Q036,¿Cuál es el costo del ácido ascórbico?,precio,0,sí,"esto puede responder solo el chat bot, solo necesitaria los precios",borrador_asistido_por_IA,validado_ventas
+Q037,¿Cuánto cuesta y cuándo me lo traen?,precio,0,sí,"esto puede responder solo el chat bot, solo necesitaria los precios",borrador_asistido_por_IA,validado_ventas
+Q038,¿Subió el precio del aceite este mes?,precio,0,sí,"esto puede responder solo el chat bot, solo necesitaria los precios",borrador_asistido_por_IA,validado_ventas
+Q039,¿Hay stock de aceite cocinero de 4 litros?,disponibilidad,1,sí,,borrador_asistido_por_IA,validado_ventas
+Q040,¿Tienen disponible ácido cítrico?,disponibilidad,1,sí,,borrador_asistido_por_IA,validado_ventas
+Q041,¿Ya llegó la mayonesa Gustadina?,disponibilidad,1,sí,,borrador_asistido_por_IA,validado_ventas
+Q042,Necesito saber si hay existencia de achiote en pepa,disponibilidad,1,sí,,borrador_asistido_por_IA,validado_ventas
+Q043,stok de aceite alesol,disponibilidad,1,sí,,borrador_asistido_por_IA,validado_ventas
+Q044,¿Les queda aceite de 20 litros?,disponibilidad,1,sí,,borrador_asistido_por_IA,validado_ventas
+Q045,¿Cuándo vuelve a haber ají oriental?,disponibilidad,1,sí,,borrador_asistido_por_IA,validado_ventas
+Q046,¿Hay unidades de alginato de sodio para esta semana?,disponibilidad,1,sí,,borrador_asistido_por_IA,validado_ventas
+Q047,¿Me confirman si tienen inventario de ablandador de carne?,disponibilidad,1,sí,,borrador_asistido_por_IA,validado_ventas
+Q048,¿Falta mucho para que reciban el aderezo ranchero?,disponibilidad,1,sí,,borrador_asistido_por_IA,validado_ventas
+Q049,¿Podrían decirme si hay de eso en bodega?,disponibilidad,1,sí,,borrador_asistido_por_IA,validado_ventas
+Q050,¿Tienen para entrega inmediata el ácido ascórbico?,disponibilidad,1,sí,,borrador_asistido_por_IA,validado_ventas
+Q051,¿Se agotó el aceite cocinero galón?,disponibilidad,1,sí,,borrador_asistido_por_IA,validado_ventas
+Q052,¿Todavía quedan fundas de aceite alesol?,disponibilidad,1,sí,,borrador_asistido_por_IA,validado_ventas
+Q053,¿Qué marcas de aceite manejan?,catalogo,0,sí,,borrador_asistido_por_IA,validado_ventas
+Q054,Busco mayonesa en galón,catalogo,0,sí,,borrador_asistido_por_IA,validado_ventas
+Q055,¿Ofrecen aceites en presentación de 20 litros?,catalogo,0,sí,,borrador_asistido_por_IA,validado_ventas
+Q056,¿Tienen ají en pasta?,catalogo,0,sí,,borrador_asistido_por_IA,validado_ventas
+Q057,Necesito un conservante para mis panes,catalogo,0,sí,,borrador_asistido_por_IA,validado_ventas
+Q058,¿Qué productos tienen para freír?,catalogo,0,sí,,borrador_asistido_por_IA,validado_ventas
+Q059,¿Tienen aderezos para ensaladas?,catalogo,0,sí,,borrador_asistido_por_IA,validado_ventas
+Q060,Me envían el catálogo completo por favor,catalogo,1,sí,,borrador_asistido_por_IA,validado_ventas
+Q061,¿Qué salsas picantes venden?,catalogo,0,sí,,borrador_asistido_por_IA,validado_ventas
+Q062,Busco algo para dar textura a espumas,catalogo,0,sí,,borrador_asistido_por_IA,validado_ventas
+Q063,¿Qué ablandadores de carne tienen?,catalogo,0,sí,,borrador_asistido_por_IA,validado_ventas
+Q064,Mi restaurante necesita colorante natural para el arroz,catalogo,0,sí,,borrador_asistido_por_IA,validado_ventas
+Q065,¿Venden ácido cítrico en frasco pequeño?,catalogo,0,sí,,borrador_asistido_por_IA,validado_ventas
+Q066,¿Manejan algo para evitar que se oscurezca la fruta?,catalogo,0,sí,,borrador_asistido_por_IA,validado_ventas
+Q067,Quisiera ver las opciones de mayonesa,catalogo,0,sí,,borrador_asistido_por_IA,validado_ventas
+Q068,¿Cuántas presentaciones de aceite hay?,catalogo,0,sí,,borrador_asistido_por_IA,validado_ventas
+Q069,Buenos días,desconocida,1,sí,,borrador_asistido_por_IA,validado_ventas
+Q070,"Hola, ¿con quién hablo?",desconocida,1,sí,,borrador_asistido_por_IA,validado_ventas
+Q071,¿Cuál es su horario de atención?,desconocida,0,incorrecta_sin_etiqueta_nueva,esto puede aprender directamente dandole la información base de la empresa,borrador_asistido_por_IA,validado_ventas
+Q072,¿Dónde están ubicados?,desconocida,0,incorrecta_sin_etiqueta_nueva,esto puede aprender directamente dandole la información base de la empresa,borrador_asistido_por_IA,validado_ventas
+Q073,Mi pedido llegó incompleto,desconocida,1,incorrecta_sin_etiqueta_nueva,Puede requerir un cambio o completar el pedido,borrador_asistido_por_IA,validado_ventas
+Q074,Quiero reclamar por un producto en mal estado,desconocida,1,incorrecta_sin_etiqueta_nueva,Puede requerir un cambio,borrador_asistido_por_IA,validado_ventas
+Q075,Necesito una copia de la factura del mes pasado,desconocida,1,incorrecta_sin_etiqueta_nueva,ya es cliente,borrador_asistido_por_IA,validado_ventas
+Q076,¿Hacen envíos fuera de Quito?,desconocida,1,incorrecta_sin_etiqueta_nueva,puede ser una venta,borrador_asistido_por_IA,validado_ventas
+Q077,"Gracias, quedo atento",desconocida,1,sí,,borrador_asistido_por_IA,validado_ventas
+Q078,¿Entregan mañana si pido hoy?,desconocida,1,incorrecta_sin_etiqueta_nueva,puede ser una venta,borrador_asistido_por_IA,validado_ventas
+Q079,¿Pueden darme crédito a 30 días?,desconocida,1,incorrecta_sin_etiqueta_nueva,puede ser una venta,borrador_asistido_por_IA,validado_ventas
+Q080,El conductor no llegó hoy,desconocida,1,incorrecta_sin_etiqueta_nueva,puede que hayan tenido un problema con ruta pero ya es cliente,borrador_asistido_por_IA,validado_ventas
+Q081,¿Aceptan pago con tarjeta?,desconocida,1,incorrecta_sin_etiqueta_nueva,inforamción base de la empresa ,borrador_asistido_por_IA,validado_ventas
+Q082,Quiero hablar con un asesor,desconocida,1,incorrecta_sin_etiqueta_nueva,puede ser una venta,borrador_asistido_por_IA,validado_ventas

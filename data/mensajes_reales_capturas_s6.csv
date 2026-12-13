@@ -1,0 +1,20 @@
+﻿id,consulta,intencion_real,derivar_esperado,origen,validado_negocio,captura
+W001,Buenos días información de su producto. [nombre] te escribí por facebook,catalogo,1,mensaje_real_whatsapp_captura,etiqueta_pendiente_ventas,cap01.png
+W002,Por favor me puede ayudar con información de los palillos.,catalogo,0,mensaje_real_whatsapp_captura,etiqueta_pendiente_ventas,cap02.png
+W003,"Buenas tardes, porfavor me puede ayudar con información sobre el azúcar impalpable",catalogo,0,mensaje_real_whatsapp_captura,etiqueta_pendiente_ventas,cap03.png
+W004,Buenas tardes le saluda [nombre] quien le llamó para hacer un pedido,compra,1,mensaje_real_whatsapp_captura,etiqueta_pendiente_ventas,cap04.png
+W005,Buenas noches. Ayúdeme con el precio de la caja de fideo Tallarín de una libra y media libra,precio,1,mensaje_real_whatsapp_captura,etiqueta_pendiente_ventas,cap05.png
+W006,Buenas tardes. Por facebook vi la publicidad. Y me dieron este número. Necesito adquirir aceitunas para venta en mi negocio. Soy [nombre] de la ciudad de [ciudad],compra,1,mensaje_real_whatsapp_captura,etiqueta_pendiente_ventas,cap06.png
+W007,Buenas tardes. Por favor necesito hacer un pedido. 2 baldes de aceitunas verdes sin hueso. Orégano en qué presentación tienen? Ajo en hojuelas,compra,1,mensaje_real_whatsapp_captura,etiqueta_pendiente_ventas,cap07.png
+W008,Buenas tardes en donde están ubicados. Necesito pomas de 100 litros,compra,1,mensaje_real_whatsapp_captura,etiqueta_pendiente_ventas,cap08.png
+W009,Porfavor talvez tiene salsa de soya oriental?,catalogo,0,mensaje_real_whatsapp_captura,etiqueta_pendiente_ventas,cap09.png
+W010,Quiero saber los precios que ustedes tienen para ver si tomamos una decisión en trabajar con ustedes,precio,1,mensaje_real_whatsapp_captura,etiqueta_pendiente_ventas,cap10.png
+W011,Buen dia tal vez disponen de canguil para microondas ?,disponibilidad,1,mensaje_real_whatsapp_captura,etiqueta_pendiente_ventas,cap11.png
+W012,hola. estoy necesitando afrecho de trigo. me ayuda con la información,catalogo,1,mensaje_real_whatsapp_captura,etiqueta_pendiente_ventas,cap12.png
+W013,Buenas tardes por favor ayúdeme con el vamos de ls aceitunas y las alcaparras. 25kg de aceituna rellena. 25 kg de aceituna con pepa para tamales. 3 baldes de alcaparra. El bulto de orégano. Cuanto vale,compra,1,mensaje_real_whatsapp_captura,etiqueta_pendiente_ventas,cap13.png
+W014,Buenas me puedes regalar información del saco de palomitas tipo hongo que precio tienen,precio,1,mensaje_real_whatsapp_captura,etiqueta_pendiente_ventas,cap14.png
+W015,"Hola, me ayudas con información del pistacho sin cáscara",catalogo,0,mensaje_real_whatsapp_captura,etiqueta_pendiente_ventas,cap15.png
+W016,Buenos días me ayuda con información de las brochetas decorativa,catalogo,0,mensaje_real_whatsapp_captura,etiqueta_pendiente_ventas,cap16.png
+W017,Hola buen día más información sobre los hongos por favor,catalogo,0,mensaje_real_whatsapp_captura,etiqueta_pendiente_ventas,cap17.png
+W018,Precio de distribuidor de los durazno. por favor gracias,precio,1,mensaje_real_whatsapp_captura,etiqueta_pendiente_ventas,cap18.png
+W019,El paq de sobre manila x cuanto ?,precio,1,mensaje_real_whatsapp_captura,etiqueta_pendiente_ventas,cap20.png
