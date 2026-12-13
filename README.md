@@ -2,7 +2,7 @@
 
 Proyecto de Titulación MIA · TTMZ0055-462 · Grupo 5 · Peter Cañizares, Henry Mantilla
 
-Compara el punto de partida por **reglas** con un primer modelo scikit-learn (TF-IDF + regresión logística).
+Compara el punto de partida por reglas con un primer modelo scikit-learn (TF-IDF + regresión logística).
 Positivo = "la consulta requiere asesor humano"; el error caro es no derivar (falso negativo).
 
 ## Parámetros únicos
