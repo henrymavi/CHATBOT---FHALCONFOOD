@@ -1,6 +1,0 @@
-﻿cambio,texto,p_catalogo,decision
-Mensaje original,¿Tienen disponible ácido cítrico?,0.623,responde solo
-Quitar «Tienen»,¿disponible ácido cítrico?,0.398,deriva
-Cambiar «Tienen» por «Hay»,¿Hay disponible ácido cítrico?,0.368,deriva
-Cambiar «Tienen» por «Manejan»,¿Manejan disponible ácido cítrico?,0.559,deriva
-Quitar «disponible»,¿Tienen ácido cítrico?,0.651,responde solo
