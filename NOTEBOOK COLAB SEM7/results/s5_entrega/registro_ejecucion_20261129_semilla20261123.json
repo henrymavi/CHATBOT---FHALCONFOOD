@@ -1,0 +1,17 @@
+{
+  "fecha_utc": "2026-11-29T18:44:01.574771+00:00",
+  "semilla": 20261123,
+  "umbral_elegido": 0.6,
+  "positivo": "requiere asesor humano",
+  "n_total": 82,
+  "n_entrenamiento": 57,
+  "n_prueba": 25,
+  "consultas_validadas_por_negocio": 0,
+  "sha256_excel": "3f887f54409dbb3cb267355a4713707468877bd568924394a2af8de8dbdcf5ac",
+  "versiones": {
+    "python": "3.13.18",
+    "pandas": "3.0.5",
+    "numpy": "2.5.3",
+    "scikit-learn": "1.9.1"
+  }
+}

@@ -1,0 +1,5 @@
+﻿,exactitud,recall,FN,FP,F1,acierto_intencion,reales_TP,reales_FN,reales_FP,reales_TN,reales_acierto_intencion,p_cat_con_marco,p_cat_sin_marco,n_cat_con_marco,n_cat_sin_marco
+Base (sin quitar nada),0.578,0.993,0.1,10.45,0.719,0.498,13.0,0.0,6.0,0.0,0.263,0.422,0.192,10.0,6.0
+Sin marco de la pregunta,0.544,0.996,0.05,11.35,0.704,0.462,13.0,0.0,6.0,0.0,0.316,0.269,0.222,10.0,6.0
+Sin saludo y cortesía,0.572,0.993,0.1,10.6,0.716,0.526,13.0,0.0,6.0,0.0,0.263,0.414,0.191,10.0,6.0
+Sin nombres de producto ni unidades,0.614,0.996,0.05,9.6,0.738,0.618,12.0,1.0,6.0,0.0,0.263,0.547,0.345,10.0,6.0
