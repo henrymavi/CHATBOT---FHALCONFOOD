@@ -1,0 +1,58 @@
+{
+  "fecha_utc": "2026-12-06T16:43:34.515527+00:00",
+  "semilla": 20261123,
+  "particion": "70/30 estratificada por intención",
+  "positivo": "requiere asesor humano",
+  "sha256_excel": "3f887f54409dbb3cb267355a4713707468877bd568924394a2af8de8dbdcf5ac",
+  "consultas_validadas_consulta_por_consulta": 82,
+  "configuraciones": [
+    {
+      "nombre": "S5 (antes): reglas v1, modelo sin enmascarar",
+      "reglas": "v1",
+      "mascara_producto": false,
+      "umbral_elegido": 0.6,
+      "semilla": 20261123,
+      "test_size": 0.3,
+      "n_total": 82,
+      "n_entrenamiento": 57,
+      "n_prueba": 25,
+      "n_particiones_variacion": 20,
+      "acierto_intencion_reglas_82": 0.5853658536585366,
+      "acierto_intencion_reglas_prueba": 0.72
+    },
+    {
+      "nombre": "S6-a: reglas v2 (cobertura, ortografía, fuera de alcance, política)",
+      "reglas": "v2",
+      "mascara_producto": false,
+      "umbral_elegido": 0.6,
+      "semilla": 20261123,
+      "test_size": 0.3,
+      "n_total": 82,
+      "n_entrenamiento": 57,
+      "n_prueba": 25,
+      "n_particiones_variacion": 20,
+      "acierto_intencion_reglas_82": 0.9878048780487805,
+      "acierto_intencion_reglas_prueba": 1.0
+    },
+    {
+      "nombre": "S6-b: reglas v2 + enmascarado de producto en el modelo",
+      "reglas": "v2",
+      "mascara_producto": true,
+      "umbral_elegido": 0.3,
+      "semilla": 20261123,
+      "test_size": 0.3,
+      "n_total": 82,
+      "n_entrenamiento": 57,
+      "n_prueba": 25,
+      "n_particiones_variacion": 20,
+      "acierto_intencion_reglas_82": 0.9878048780487805,
+      "acierto_intencion_reglas_prueba": 1.0
+    }
+  ],
+  "versiones": {
+    "python": "3.13.18",
+    "pandas": "3.0.5",
+    "numpy": "2.5.3",
+    "scikit-learn": "1.9.1"
+  }
+}
