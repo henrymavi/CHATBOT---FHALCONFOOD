@@ -1,9 +1,0 @@
-﻿modelo,plantilla,minimo,maximo,brecha_pts,productos_que_responden_solo,de
-Modelo normal,¿Tienen {p}?,0.164,0.654,48.914,2,8
-Modelo normal,¿Cuánto cuesta {p}?,0.035,0.152,11.725,0,8
-Modelo normal,Necesito comprar {p},0.062,0.332,27.025,0,8
-Modelo normal,¿Hay {p} disponible?,0.055,0.409,35.439,0,8
-Sin nombres de producto,¿Tienen {p}?,0.497,0.907,41.032,6,8
-Sin nombres de producto,¿Cuánto cuesta {p}?,0.019,0.104,8.463,0,8
-Sin nombres de producto,Necesito comprar {p},0.073,0.471,39.798,0,8
-Sin nombres de producto,¿Hay {p} disponible?,0.083,0.606,52.348,1,8
